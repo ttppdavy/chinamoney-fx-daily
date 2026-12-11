@@ -1,54 +1,54 @@
 {
-  "retrieved_at_utc": "2026-12-10T00:10:29+00:00",
-  "source_date": "2026-12-09",
+  "retrieved_at_utc": "2026-12-11T02:42:13+00:00",
+  "source_date": "2026-12-11",
   "snapshot_count": 8,
-  "observation_count": 209,
+  "observation_count": 208,
   "sources": [
     {
       "name": "fixing",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "time": "09:15",
       "rows": 25
     },
     {
       "name": "reference_rate",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "time": "14:00",
-      "rows": 105
+      "rows": 110
     },
     {
       "name": "swaps",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "16:30",
       "rows": 19
     },
     {
       "name": "options",
-      "date": "2026-12-09",
-      "time": "16:00",
+      "date": "2026-12-11",
+      "time": "10:00",
       "rows": 13
     },
     {
       "name": "options",
-      "date": "2026-12-09",
-      "time": "16:00",
+      "date": "2026-12-11",
+      "time": "10:00",
       "rows": 13
     },
     {
       "name": "options",
-      "date": "2026-12-09",
-      "time": "16:00",
+      "date": "2026-12-11",
+      "time": "10:00",
       "rows": 13
     },
     {
       "name": "options",
-      "date": "2026-12-09",
-      "time": "16:00",
+      "date": "2026-12-11",
+      "time": "10:00",
       "rows": 13
     },
     {
       "name": "implied_rates",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "",
       "rows": 13
     }

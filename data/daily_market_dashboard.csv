@@ -14268,4 +14268,212 @@ source_date,source_time,dataset,instrument,surface,tenor,metric,value,unit,day_c
 2026-12-09,16:30,swaps,USD.CNY,,SN,swap_points,-15.7,pips,-10.54,9.0,9.0,67,67,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
 2026-12-09,16:30,swaps,USD.CNY,,TN,forward_all_in,6.6762,rate,0.0033,49.3,49.3,67,67,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
 2026-12-09,16:30,swaps,USD.CNY,,TN,swap_points,-5.18,pips,-0.22,43.3,43.3,67,67,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,,implied_rates,USD,,18M,implied_usd_rate,4.4983,pct,0.0008,55.9,55.9,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,1D,implied_usd_rate,4.2365,pct,0.0969,86.8,86.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,1M,implied_usd_rate,4.358,pct,-0.0048,94.1,94.1,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,1W,implied_usd_rate,4.242,pct,0.0329,92.6,92.6,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,1Y,implied_usd_rate,4.4915,pct,-0.0081,70.6,70.6,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,2M,implied_usd_rate,4.372,pct,-0.0216,92.8,92.8,69,69,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,2W,implied_usd_rate,4.3015,pct,0.0035,95.6,95.6,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,2Y,implied_usd_rate,4.4871,pct,-0.0116,44.1,44.1,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,3M,implied_usd_rate,4.3762,pct,-0.0274,91.2,91.2,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,3W,implied_usd_rate,4.3375,pct,-0.0045,97.1,97.1,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,3Y,implied_usd_rate,4.4662,pct,-0.0022,41.2,41.2,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,6M,implied_usd_rate,4.4464,pct,-0.0104,92.6,92.6,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
+2026-12-10,,implied_rates,USD,,9M,implied_usd_rate,4.4909,pct,-0.0062,86.8,86.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvuir/
 2026-12-10,14:00,reference_rate,USD/CNY,,,reference_rate_14,6.6751,rate,0.0029,43.8,43.8,73,73,https://www.chinamoney.com.cn/ags/ms/cm-u-bk-fx/RefRateHis
+2026-12-10,16:30,swaps,USD.CNY,,18M,forward_all_in,6.3613,rate,-0.0034,23.5,23.5,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,18M,swap_points,-3105.0,pips,5.0,35.3,35.3,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,1M,forward_all_in,6.655,rate,-0.0037,33.8,33.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,1M,swap_points,-168.45,pips,0.69,14.7,14.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,1W,forward_all_in,6.668,rate,-0.0039,39.7,39.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,1W,swap_points,-37.77,pips,-0.36,11.8,11.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,1Y,forward_all_in,6.4641,rate,-0.0021,22.1,22.1,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,1Y,swap_points,-2077.5,pips,16.75,11.8,11.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,2M,forward_all_in,6.637,rate,-0.0019,30.9,30.9,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,2M,swap_points,-348.1,pips,19.3,8.8,8.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,2W,forward_all_in,6.6642,rate,-0.0022,39.7,39.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,2W,swap_points,-76.0,pips,16.15,14.7,14.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,2Y,forward_all_in,6.2618,rate,-0.0024,32.4,32.4,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,2Y,swap_points,-4100.0,pips,15.0,45.6,45.6,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,3M,forward_all_in,6.6223,rate,-0.0039,39.7,39.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,3M,swap_points,-495.35,pips,-1.05,14.7,14.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,3W,forward_all_in,6.6604,rate,-0.0022,38.2,38.2,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,3W,swap_points,-114.06,pips,16.69,8.8,8.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,3Y,forward_all_in,6.0718,rate,-0.0039,51.5,51.5,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,3Y,swap_points,-6000.0,pips,0.0,57.4,57.4,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,4M,forward_all_in,6.605,rate,-0.0032,27.9,27.9,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,4M,swap_points,-668.0,pips,6.9,8.8,8.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,4Y,forward_all_in,5.8968,rate,0.0054,57.4,57.4,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,4Y,swap_points,-7750.0,pips,92.5,61.8,61.8,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,5M,forward_all_in,6.588,rate,-0.0035,29.4,29.4,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,5M,swap_points,-838.5,pips,3.0,10.3,10.3,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,5Y,forward_all_in,5.7218,rate,0.0111,60.3,60.3,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,5Y,swap_points,-9500.0,pips,150.0,64.7,64.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,6M,forward_all_in,6.5699,rate,-0.0036,25.0,25.0,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,6M,swap_points,-1019.0,pips,2.5,2.9,2.9,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,9M,forward_all_in,6.5163,rate,-0.0022,23.5,23.5,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,9M,swap_points,-1555.5,pips,16.0,5.9,5.9,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,ON,forward_all_in,6.6739,rate,-0.0028,41.2,41.2,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,ON,swap_points,-5.0,pips,-0.1,54.4,54.4,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,SN,forward_all_in,6.6713,rate,-0.0028,39.7,39.7,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,SN,swap_points,-5.38,pips,10.32,29.4,29.4,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,TN,forward_all_in,6.6734,rate,-0.0028,41.2,41.2,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-10,16:30,swaps,USD.CNY,,TN,swap_points,-15.54,pips,-10.36,13.2,13.2,68,68,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
+2026-12-11,09:15,fixing,USD/CNY,,,fixing,6.7088,rate,0.0007,14.7,14.7,68,68,https://www.chinamoney.com.cn/chinese/bkccpr/
+2026-12-11,10:00,options,USD.CNY,10D BF,18M,implied_vol_ask,0.75,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,18M,implied_vol_bid,0.35,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,18M,implied_vol_mid,0.55,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1D,implied_vol_ask,0.2,pct,0.0,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1D,implied_vol_bid,0.2,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1D,implied_vol_mid,0.2,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1M,implied_vol_ask,0.3,pct,0.12,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1M,implied_vol_bid,0.05,pct,-0.13,31.2,31.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1M,implied_vol_mid,0.175,pct,-0.005,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1W,implied_vol_ask,0.3,pct,0.15,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1W,implied_vol_bid,0.0,pct,-0.15,43.8,43.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1W,implied_vol_mid,0.15,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1Y,implied_vol_ask,0.7,pct,0.0,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1Y,implied_vol_bid,0.35,pct,0.0,71.9,71.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,1Y,implied_vol_mid,0.525,pct,0.0,59.4,59.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2M,implied_vol_ask,0.4,pct,0.15,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2M,implied_vol_bid,0.1,pct,-0.15,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2M,implied_vol_mid,0.25,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2W,implied_vol_ask,0.3,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2W,implied_vol_bid,0.0,pct,0.0,56.2,56.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2W,implied_vol_mid,0.15,pct,0.0,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2Y,implied_vol_ask,0.8,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2Y,implied_vol_bid,0.4,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,2Y,implied_vol_mid,0.6,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3M,implied_vol_ask,0.5,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3M,implied_vol_bid,0.2,pct,0.0,59.4,59.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3M,implied_vol_mid,0.35,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3W,implied_vol_ask,0.15,pct,-0.15,43.8,43.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3W,implied_vol_bid,0.15,pct,0.15,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3W,implied_vol_mid,0.15,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3Y,implied_vol_ask,0.8,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3Y,implied_vol_bid,0.4,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,3Y,implied_vol_mid,0.6,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,6M,implied_vol_ask,0.6,pct,0.0,75.0,75.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,6M,implied_vol_bid,0.3,pct,0.0,65.6,65.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,6M,implied_vol_mid,0.45,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,9M,implied_vol_ask,0.7,pct,0.0,71.9,71.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,9M,implied_vol_bid,0.3,pct,0.0,71.9,71.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,10D BF,9M,implied_vol_mid,0.5,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,18M,implied_vol_ask,0.3,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,18M,implied_vol_bid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,18M,implied_vol_mid,0.2,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1D,implied_vol_ask,0.1,pct,0.0,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1D,implied_vol_bid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1D,implied_vol_mid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1M,implied_vol_ask,0.0935,pct,0.0017,71.9,71.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1M,implied_vol_bid,0.09,pct,-0.0018,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1M,implied_vol_mid,0.0918,pct,0.0,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1W,implied_vol_ask,0.085,pct,0.0125,50.0,50.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1W,implied_vol_bid,0.065,pct,-0.0075,68.8,68.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1W,implied_vol_mid,0.075,pct,0.0025,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1Y,implied_vol_ask,0.195,pct,0.001,53.1,53.1,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1Y,implied_vol_bid,0.193,pct,0.001,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,1Y,implied_vol_mid,0.194,pct,0.001,84.4,84.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2M,implied_vol_ask,0.1035,pct,0.001,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2M,implied_vol_bid,0.1,pct,-0.0025,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2M,implied_vol_mid,0.1018,pct,-0.0007,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2W,implied_vol_ask,0.08,pct,0.0025,53.1,53.1,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2W,implied_vol_bid,0.07,pct,0.0,87.5,87.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2W,implied_vol_mid,0.075,pct,0.0012,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2Y,implied_vol_ask,0.35,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2Y,implied_vol_bid,0.15,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,2Y,implied_vol_mid,0.25,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3M,implied_vol_ask,0.104,pct,-0.001,56.2,56.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3M,implied_vol_bid,0.101,pct,-0.0005,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3M,implied_vol_mid,0.1025,pct,-0.0008,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3W,implied_vol_ask,0.1,pct,-0.1,65.6,65.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3W,implied_vol_bid,0.1,pct,0.1,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3W,implied_vol_mid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3Y,implied_vol_ask,0.35,pct,0.0,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3Y,implied_vol_bid,0.15,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,3Y,implied_vol_mid,0.25,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,6M,implied_vol_ask,0.164,pct,-0.001,50.0,50.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,6M,implied_vol_bid,0.1615,pct,-0.001,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,6M,implied_vol_mid,0.1628,pct,-0.0022,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,9M,implied_vol_ask,0.187,pct,-0.0005,56.2,56.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,9M,implied_vol_bid,0.184,pct,0.0015,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D BF,9M,implied_vol_mid,0.1855,pct,0.0005,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,18M,implied_vol_ask,0.4,pct,0.0,43.8,43.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,18M,implied_vol_bid,-0.2,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,18M,implied_vol_mid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1D,implied_vol_ask,0.25,pct,0.0,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1D,implied_vol_bid,0.25,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1D,implied_vol_mid,0.25,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1M,implied_vol_ask,0.25,pct,-0.0813,87.5,87.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1M,implied_vol_bid,0.15,pct,-0.1813,87.5,87.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1M,implied_vol_mid,0.2,pct,-0.1313,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1W,implied_vol_ask,0.5,pct,0.125,87.5,87.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1W,implied_vol_bid,0.15,pct,-0.225,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1W,implied_vol_mid,0.325,pct,-0.05,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1Y,implied_vol_ask,0.225,pct,0.025,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1Y,implied_vol_bid,0.15,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,1Y,implied_vol_mid,0.1875,pct,0.0125,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2M,implied_vol_ask,0.25,pct,-0.025,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2M,implied_vol_bid,0.15,pct,-0.125,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2M,implied_vol_mid,0.2,pct,-0.075,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2W,implied_vol_ask,0.45,pct,-0.05,78.1,78.1,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2W,implied_vol_bid,0.15,pct,-0.05,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2W,implied_vol_mid,0.3,pct,-0.05,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2Y,implied_vol_ask,0.4,pct,0.0,43.8,43.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2Y,implied_vol_bid,-0.2,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,2Y,implied_vol_mid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3M,implied_vol_ask,0.25,pct,-0.05,75.0,75.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3M,implied_vol_bid,0.15,pct,-0.05,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3M,implied_vol_mid,0.2,pct,-0.05,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3W,implied_vol_ask,0.25,pct,-0.45,46.9,46.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3W,implied_vol_bid,0.25,pct,0.25,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3W,implied_vol_mid,0.25,pct,-0.1,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3Y,implied_vol_ask,0.4,pct,0.0,43.8,43.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3Y,implied_vol_bid,-0.2,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,3Y,implied_vol_mid,0.1,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,6M,implied_vol_ask,0.25,pct,0.0,87.5,87.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,6M,implied_vol_bid,0.15,pct,-0.025,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,6M,implied_vol_mid,0.2,pct,-0.0125,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,9M,implied_vol_ask,0.25,pct,0.025,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,9M,implied_vol_bid,0.15,pct,0.0,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,25D RR,9M,implied_vol_mid,0.2,pct,0.0125,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,18M,implied_vol_ask,3.5,pct,0.1,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,18M,implied_vol_bid,3.05,pct,0.1,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,18M,implied_vol_mid,3.275,pct,0.1,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1D,implied_vol_ask,2.5,pct,0.1182,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1D,implied_vol_bid,2.5,pct,0.1182,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1D,implied_vol_mid,2.5,pct,0.1182,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1M,implied_vol_ask,1.9,pct,-0.0118,84.4,84.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1M,implied_vol_bid,1.75,pct,-0.1618,84.4,84.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1M,implied_vol_mid,1.825,pct,-0.0868,84.4,84.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1W,implied_vol_ask,1.85,pct,-0.2873,87.5,87.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1W,implied_vol_bid,1.6,pct,-0.5373,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1W,implied_vol_mid,1.725,pct,-0.4123,84.4,84.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1Y,implied_vol_ask,3.225,pct,0.1,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1Y,implied_vol_bid,3.125,pct,0.025,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,1Y,implied_vol_mid,3.175,pct,0.075,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2M,implied_vol_ask,2.075,pct,0.05,78.1,78.1,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2M,implied_vol_bid,1.925,pct,-0.1,59.4,59.4,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2M,implied_vol_mid,2.0,pct,-0.025,71.9,71.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2W,implied_vol_ask,1.75,pct,-0.4,75.0,75.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2W,implied_vol_bid,1.55,pct,-0.4,68.8,68.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2W,implied_vol_mid,1.65,pct,-0.39,78.1,78.1,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2Y,implied_vol_ask,3.9,pct,0.25,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2Y,implied_vol_bid,3.2,pct,0.1,75.0,75.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,2Y,implied_vol_mid,3.55,pct,0.175,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3M,implied_vol_ask,2.275,pct,0.025,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3M,implied_vol_bid,2.1,pct,0.1,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3M,implied_vol_mid,2.1875,pct,0.0625,62.5,62.5,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3W,implied_vol_ask,1.675,pct,-0.425,65.6,65.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3W,implied_vol_bid,1.675,pct,-0.025,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3W,implied_vol_mid,1.675,pct,-0.35,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3Y,implied_vol_ask,4.1,pct,0.1,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3Y,implied_vol_bid,3.3,pct,0.1,81.2,81.2,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,3Y,implied_vol_mid,3.7,pct,0.1,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,6M,implied_vol_ask,2.725,pct,0.125,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,6M,implied_vol_bid,2.6,pct,0.05,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,6M,implied_vol_mid,2.6625,pct,0.1125,93.8,93.8,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,9M,implied_vol_ask,3.025,pct,0.11,96.9,96.9,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,9M,implied_vol_bid,2.9,pct,0.025,90.6,90.6,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
+2026-12-11,10:00,options,USD.CNY,ATM,9M,implied_vol_mid,2.9625,pct,0.0875,100.0,100.0,32,32,https://www.chinamoney.com.cn/chinese/bkcurvfqq/
