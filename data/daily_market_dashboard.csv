@@ -17609,3 +17609,4 @@ source_date,source_time,dataset,instrument,surface,tenor,metric,value,unit,day_c
 2026-12-31,16:30,swaps,USD.CNY,,TN,forward_all_in,6.6691,rate,0.0047,25.3,25.3,83,83,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
 2026-12-31,16:30,swaps,USD.CNY,,TN,swap_points,-4.52,pips,13.58,91.6,91.6,83,83,https://www.chinamoney.com.cn/chinese/bkcurvfsw/
 2027-01-01,14:00,reference_rate,USD/CNY,,,reference_rate_14,6.66966,rate,0.00556,27.6,27.6,87,87,https://www.chinamoney.com.cn/ags/ms/cm-u-bk-fx/RefRateHis
+2027-01-02,14:00,reference_rate,USD/CNY,,,reference_rate_14,6.66966,rate,0.0,28.4,28.4,88,88,https://www.chinamoney.com.cn/ags/ms/cm-u-bk-fx/RefRateHis
